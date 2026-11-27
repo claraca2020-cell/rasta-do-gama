@@ -1,5 +1,47 @@
 [
  {
+  "slug": "pre-venda-bermuda-rasta-do-gama",
+  "name": "PRÉ VENDA BERMUDA RASTA DO GAMA",
+  "category": "Camisas",
+  "price": "120,00",
+  "unit": "por unidade",
+  "badge": "",
+  "description": "BERMUDA RASTA - TECIDO CARGP RIPSTOP COM TODOS OS LOGOS E ESCRITAS BORDADOS",
+  "features": [],
+  "options": [
+   {
+    "label": "TAMANHOS",
+    "values": [
+     "P"
+    ]
+   },
+   {
+    "label": "TAMANHO",
+    "values": [
+     "M"
+    ]
+   },
+   {
+    "label": "TAMANHO",
+    "values": [
+     "G"
+    ]
+   },
+   {
+    "label": "TAMANHO",
+    "values": [
+     "GG"
+    ]
+   }
+  ],
+  "images": [
+   "/loja/painel/2026-11/mwzjoh8c-a12f2701.webp"
+  ],
+  "stock": "disponivel",
+  "quantity": 40,
+  "visible": true
+ },
+ {
   "slug": "bone-rasta-verde-papagaio",
   "name": "Boné Trucker Rasta Verde Papagaio",
   "category": "Bonés",
