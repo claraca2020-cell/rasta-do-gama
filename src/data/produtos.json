@@ -263,7 +263,7 @@
   "images": [
    "/loja/faixa-mao-1.webp"
   ],
-  "stock": "disponivel",
+  "stock": "esgotado",
   "quantity": null,
   "visible": true
  }
