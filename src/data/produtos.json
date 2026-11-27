@@ -88,9 +88,9 @@
    "/loja/casaco-real-3.webp",
    "/loja/casaco-2.webp"
   ],
-  "stock": "encomenda",
+  "stock": "esgotado",
   "quantity": null,
-  "visible": true
+  "visible": false
  },
  {
   "slug": "camisa-rasta",
