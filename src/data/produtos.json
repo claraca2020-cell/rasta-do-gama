@@ -130,7 +130,7 @@
    "/loja/casaco-real-3.webp",
    "/loja/casaco-2.webp"
   ],
-  "stock": "esgotado",
+  "stock": "encomenda",
   "quantity": null,
   "visible": false
  },
